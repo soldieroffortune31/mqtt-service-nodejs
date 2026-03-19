@@ -1,5 +1,4 @@
 const { default: mqtt } = require('mqtt')
-const mttq = require('mqtt')
 
 const client = mqtt.connect("mqtt://localhost:1883")
 
